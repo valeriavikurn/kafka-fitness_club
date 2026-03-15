@@ -140,4 +140,4 @@ python producer.py
 ```
 
 ### Итог
-![Screenshot](screenshot.png)
+![image]([https://user-images.githubusercontent.com/.../image.png](https://github.com/valeriavikurn/kafka-fitness_club/blob/master/Screenshot.png))
